@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Blaka&family=Caveat:wght@400..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inconsolata:wght@200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@700&family=Tapestry&display=swap');
+
+
+
+
+
+
+/*
+ Green 500: hsl(158, 36%, 37%)
+- Green 700: hsl(158, 42%, 18%)
+
+### Neutral
+
+- Black: hsl(212, 21%, 14%)
+- Grey: hsl(228, 12%, 48%)
+- Cream: hsl(30, 38%, 92%)
+- White: hsl(0, 0%, 100%)
+*/
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+   background-color: hsl(30, 38%, 92%);
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+   
+
+}
+.product{
+    display: grid;
+     max-width: 600px;
+    grid-template-columns: repeat(2,1fr);
+    margin: 1rem;
+
+}
+img{
+    display: block;
+    width: 100%;
+     border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+.product .product-p{
+    background-color: white;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 2rem;
+}
+.product .product-p .perfume{
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: hsl(228, 12%, 48%);
+    text-transform: uppercase;
+}
+.product .product-p h1{
+    margin: 20px 0;
+    font-size: 30px;
+    line-height: 1;
+    color:hsl(212, 21%, 14%) ;
+
+    font-family:  "Fraunces", serif ;
+}
+.product .product-p p{
+    line-height: 1.6;
+    font-size: 14px;
+    color:hsl(228, 12%, 48%) ;
+}
+.product .product-p .hg{
+display: flex;
+
+align-items: center;
+margin: 20px 0;
+
+}
+.product .product-p .hg .hg12{
+    font-size: 30px;
+    color: hsl(158, 42%, 18%);
+      font-family:  "Fraunces", serif ;
+      font-weight: bold;
+      
+}
+.product .product-p .hg .hg1{
+    margin-right: 30px;
+}
+.product .product-p button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    background-color:  hsl(158, 36%, 37%) ;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 700;
+    cursor: pointer;
+}
+.product .product-p button::before{
+    content: "";
+    background-image: url(/images/icon-cart.svg);
+    width: 15px;
+    height: 16px;
+    margin-right: 10px;
+   
+}
+.product .product-p button:active{
+    background-color:hsl(158, 49%, 42%);
+    color: hsl(160, 30%, 92%) ;
+  
+  
+
+}
+
+
+@media (max-width:700px){
+img{
+   border-bottom-left-radius: 0px;
+    border-top-right-radius: 10px;
+}
+.product{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+}
+
+}
